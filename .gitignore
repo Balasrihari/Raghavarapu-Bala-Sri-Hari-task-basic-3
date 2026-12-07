@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+models/*.caffemodel
+models/*.prototxt
+models/*.part
+data/images/
+data/manifest.csv
+outputs/private_*
+outputs/predictions_private.csv

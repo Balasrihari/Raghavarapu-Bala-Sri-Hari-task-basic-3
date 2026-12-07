@@ -1,0 +1,10 @@
+test_blank_and_annotation (test_project.ProjectTests.test_blank_and_annotation) ... ok
+test_manifest (test_project.ProjectTests.test_manifest) ... ok
+test_metrics (test_project.ProjectTests.test_metrics) ... ok
+test_missing_models (test_project.ProjectTests.test_missing_models) ... ok
+test_transforms (test_project.ProjectTests.test_transforms) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.149s
+
+OK
